@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link Tree | Profil Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Tema Hutan Magis & Tipografi */
+        body {
+            background: linear-gradient(135deg, #064e3b, #022c22); /* Hijau hutan gelap */
+            color: #ecfdf5;
+            font-family: system-ui, -apple-system, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Latar Belakang Grid Bergerak */
+        .grid-bg {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background-image:
+                linear-gradient(to right, rgba(16, 185, 129, 0.08) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(16, 185, 129, 0.08) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: -1;
+            animation: panGrid 15s linear infinite;
+        }
+
+        @keyframes panGrid {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(40px); }
+        }
+
+        /* Animasi Melayang untuk Profil */
+        .float-anim {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+            100% { transform: translateY(0px); }
+        }
+
+        /* Efek Glow Magis pada Tombol */
+        .btn-glow {
+            transition: all 0.3s ease;
+            background: rgba(6, 78, 59, 0.4);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+
+        .btn-glow:hover {
+            box-shadow: 0 0 20px rgba(52, 211, 153, 0.4);
+            border-color: rgba(52, 211, 153, 0.8);
+            transform: translateY(-3px);
+            background: rgba(6, 78, 59, 0.8);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center justify-center p-6 relative">
+    <div class="grid-bg"></div>
+
+    <div class="max-w-md w-full flex flex-col items-center z-10">
+        
+        <div class="float-anim w-28 h-28 rounded-full border-2 border-emerald-400 overflow-hidden mb-5 shadow-[0_0_20px_rgba(52,211,153,0.3)]">
+            <img src="logo.png" alt="Foto Profil" class="w-full h-full object-cover">
+        </div>
+
+        <h1 class="text-2xl font-bold mb-1 text-emerald-50">sanzaya</h1>
+        <p class="text-emerald-200/80 mb-8 text-center text-sm font-medium">Faisal Faiz</p>
+
+        <div class="w-full space-y-4">
+            
+            <a href="https://script.google.com/macros/s/AKfycbyAa6d1pbBhnkCXO6_jxpLrrwbrTSgInA0LaoA3pAEfpMod9UwXjEvvPvFgJP5GqWGwww/exec" target="_blank" class="btn-glow block w-full py-4 px-6 rounded-xl text-center font-medium text-emerald-50 tracking-wide">
+                Laporan penjualan sanzaya & RUMA & capaian Sales
+            </a>
+            
+            <a href="https://script.google.com/macros/s/AKfycbyr1W1Im1tBHGHtj5issWvgM3rweEprIQrHykplY2u3HZAL6Iyx3g8UXqyDyyOzQOfyDQ/exec" target="_blank" class="btn-glow block w-full py-4 px-6 rounded-xl text-center font-medium text-emerald-50 tracking-wide">
+                Absensi
+            </a>
+            
+            <a href="https://script.google.com/macros/s/AKfycbyr1W1Im1tBHGHtj5issWvgM3rweEprIQrHykplY2u3HZAL6Iyx3g8UXqyDyyOzQOfyDQ/exec?p=hrd" target="_blank" class="btn-glow block w-full py-4 px-6 rounded-xl text-center font-medium text-emerald-50 tracking-wide">
+                Panel Absensi HRD
+            </a>
+
+            <a href="https://script.google.com/macros/s/AKfycbz2YZdlUHXZg73y3qJqNjt6xQahlWeHAR049w1FrFs_0-qOr9W74OgL5CiFaiAXtR-aSw/exec" class="btn-glow block w-full py-4 px-6 rounded-xl text-center font-medium text-emerald-50 tracking-wide">
+                Laporan Sales
+            </a>
+            
+        </div>
+    </div>
+</body>
+</html>
